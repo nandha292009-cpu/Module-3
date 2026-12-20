@@ -1,17 +1,26 @@
 # List Operations in Python: Sum of List Items
+## AIM
+To write a Python program that calculates the sum of all elements in a list.
 
-## 🎯 Aim
-To write a Python program that calculates the **sum of all elements** in a list.
-
-## 🧠 Algorithm
+## ALGORITHM
 1. Define a list of numbers.
-2. Use Python’s built-in `sum()` function to calculate the total.
+2. Use Python's built-in sum() function to calculate the total.
 3. Print the result.
+4. End the program.
 
-## 🧾 Program
+## PROGRAM
+```python
+a = [10, 20, 30, 40, 50]
 
-Add code here
+total = sum(a)
 
-## Output
+print("Sum of all elements:", total)
+```
 
-## Result
+## OUTPUT
+```text
+Sum of all elements: 150
+```
+
+## RESULT
+Thus, the Python program to calculate the sum of all elements in a list was successfully executed.
